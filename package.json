@@ -1,7 +1,6 @@
 {
   "name": "despliegue01",
   "version": "1.0.0",
-  "packageManager": "yarn@4.6.0",
   "main": "index.js",
   "author": "Keyli Jhosely Roncal Guevara <keyli.roncal@tecsup.edu.pe>",
   "license": "MIT",
